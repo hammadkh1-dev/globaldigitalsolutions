@@ -1,0 +1,539 @@
+[4/24/2026 3:58 PM] Jonny Aw call me if I don’t reply { +3 UTC }: <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Digital Solutions</title>
+
+<style>
+:root {
+  --bg: #050816;
+  --card: #0a0f2c;
+  --accent: #00e5ff;
+  --accent2: #8b5cf6;
+  --text: #e5e5e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #111827 0, #020617 45%, #000 100%);
+  color: var(--text);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Header */
+header {
+  padding: 20px 30px;
+  background: linear-gradient(90deg, #020617, #020617dd, #020617);
+  border-bottom: 1px solid #1f2937;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  color: #020617;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  color: var(--accent);
+}
+
+/* Language switch */
+.lang-switch {
+  display: flex;
+  gap: 8px;
+}
+
+.lang-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.lang-btn.active {
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  color: #020617;
+  border-color: transparent;
+}
+
+/* Layout */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+h2 {
+  font-size: 26px;
+  color: var(--accent);
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.hero-card {
+  background: linear-gradient(135deg, #020617, #020617f0);
+  border-radius: 18px;
+  padding: 22px 20px;
+  border: 1px solid #1f2937;
+  box-shadow: 0 18px 45px #000000aa;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #111827;
+  border: 1px solid #1f2937;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.hero-badge span {
+  font-size: 16px;
+}
+
+.hero-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.hero-sub {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.hero-highlight {
+  color: var(--accent2);
+  font-weight: 600;
+}
+
+/* Services grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #020617;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+  padding: 16px 16px 18px;
+  box-shadow: 0 10px 30px #000000aa;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  color: var(--accent);
+}
+
+.card ul {
+  padding-left: 18px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.card ul li {
+  margin-bottom: 4px;
+}
+
+/* Roadmap & tokenomics */
+.badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #111827;
+  font-size: 11px;
+  color: #9ca3af;
+  margin-bottom: 6px;
+}
+
+.roadmap-step,
+.token-box {
+  background: #020617;
+  border-radius: 14px;
+  border: 1px solid #1f2937;
+  padding: 14px 14px 16px;
+  margin-bottom: 12px;
+}
+
+.roadmap-step h3,
+.token-box h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: var(--accent2);
+}
+
+/* Contact */
+.contact-box {
+  background: #020617;
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+  padding: 18px;
+  text-align: center;
+}
+
+.contact-box a {
+  color: var(--accent);
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.contact-box a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 18px;
+  background: #020617;
+  border-top: 1px solid #1f2937;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* Language containers */
+.lang-block {
+  display: none;
+}
+
+.lang-block.active {
+  display: block;
+}
+[4/24/2026 3:58 PM] Jonny Aw call me if I don’t reply { +3 UTC }: /* Responsive */
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-title">
+    <div class="logo-circle">G</div>
+    <h1>Global Digital Solutions</h1>
+  </div>
+  <div class="lang-switch">
+    <button class="lang-btn active" data-lang="ar">العربية</button>
+    <button class="lang-btn" data-lang="en">English</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Arabic version -->
+  <div id="lang-ar" class="lang-block active">
+
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-badge">
+          <span>🚀</span> <span>أكثر من ٥ سنوات خبرة في الميم كوين</span>
+        </div>
+        <h2 class="hero-title">دعم احترافي لمشاريع الكريبتو والميم كوين</h2>
+        <p>
+          Global Digital Solutions تقدّم خدمات مميزة لدعم مشاريع
+          <span class="hero-highlight">✈️ & ✖️ & Projects</span>
+          من خلال بناء مجتمع فعّال، رفع التفاعل، وصناعة زخم حقيقي حول مشروعك.
+        </p>
+        <p class="hero-sub">
+          فويس شات، تيم Hype، أعضاء حقيقيين، أصوات، تفاعل، وسرعة تنفيذ مع سرية تامة.
+        </p>
+      </div>
+
+      <div class="hero-card">
+        <h2>لماذا نحن؟</h2>
+        <p>نضمن لك:</p>
+        <ul>
+          <li>⚡ سرعة في التنفيذ</li>
+          <li>💰 أسعار مناسبة</li>
+          <li>🕵️ سرية تامة في العمل</li>
+          <li>📈 بناء ثقة وزخم حول مشروعك</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>خدماتنا الأساسية</h2>
+      <div class="cards-grid">
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg" alt="Crypto community">
+          <h3>خدمات ✈️ — دعم المشاريع</h3>
+          <ul>
+            <li>⏩ Auto views للمحتوى والقنوات</li>
+            <li>⏩ أعضاء حقيقيين ينضمون للمشاريع</li>
+            <li>⏩ بوتات للقنوات</li>
+            <li>⏩ تفاعلات وتعليقات</li>
+            <li>⏩ أعضاء حقيقيين ينضمون للفويس شات</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/886743/pexels-photo-886743.jpeg" alt="Crypto charts">
+          <h3>Projects — دعم المنصات</h3>
+          <ul>
+            <li>⏩ تصويت Dextools</li>
+            <li>⏩ دعم Dexscreener</li>
+            <li>⏩ تصويت Major</li>
+            <li>⏩ أعضاء للفويس شات</li>
+            <li>⏩ Team Hype + Host</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg" alt="Social media growth">
+          <h3>خدمات ✖️ — السوشال ميديا</h3>
+          <ul>
+            <li>⏩ Views + Comments + Retweets</li>
+            <li>⏩ أعضاء حقيقيين ينضمون للـ Space</li>
+            <li>⏩ أعضاء للقنوات</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>خريطة الطريق</h2>
+
+      <div class="roadmap-step">
+        <div class="badge">المرحلة 1</div>
+        <h3>إعداد المشروع</h3>
+        <p>تجهيز الهوية، فهم أهداف المشروع، وتحديد خطة الدعم.</p>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="badge">المرحلة 2</div>
+        <h3>بناء المجتمع</h3>
+        <p>جلب أعضاء حقيقيين، تنشيط الفويس شات، ورفع التفاعل.</p>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="badge">المرحلة 3</div>
+        <h3>التسويق والزخم</h3>
+        <p>تصويت، Hype، دعم منصات مثل Dextools و Dexscreener.</p>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="badge">المرحلة 4</div>
+        <h3>الاستمرارية</h3>
+        <p>متابعة مستمرة، دعم طويل الأمد، وبناء سمعة قوية للمشروع.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>تواصل معنا</h2>
+      <div class="contact-box">
+        <p>للتعاون أو طلب الخدمات في أي وقت:</p>
+        <p><strong>Contact:</strong> <a href="https://t.me/jonny_Aw" target="_blank">@jonny_Aw</a></p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- English version -->
+  <div id="lang-en" class="lang-block">
+[4/24/2026 3:58 PM] Jonny Aw call me if I don’t reply { +3 UTC }: <section class="hero">
+      <div class="hero-card">
+        <div class="hero-badge">
+          <span>🚀</span> <span>5+ years in meme coin & crypto</span>
+        </div>
+        <h2 class="hero-title">Professional support for crypto & meme projects</h2>
+        <p>
+          Global Digital Solutions provides distinctive services to support
+          <span class="hero-highlight">✈️ & ✖️ & projects</span>
+          by building active communities, boosting engagement, and creating real hype around your project.
+        </p>
+        <p class="hero-sub">
+          Voice chat team, hype team, real members, votes, engagement, fast delivery and full confidentiality.
+        </p>
+      </div>
+
+      <div class="hero-card">
+        <h2>Why work with us?</h2>
+        <p>We guarantee you:</p>
+        <ul>
+          <li>⚡ Speed of work</li>
+          <li>💰 Good and flexible prices</li>
+          <li>🕵️ Full confidentiality</li>
+          <li>📈 Real impact and community trust</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Services</h2>
+      <div class="cards-grid">
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg" alt="Crypto community">
+          <h3>✈️ — Project Support</h3>
+          <ul>
+            <li>⏩ Auto views for content & channels</li>
+            <li>⏩ Real members join projects</li>
+            <li>⏩ Bots for channels</li>
+            <li>⏩ Reacts and comments</li>
+            <li>⏩ Real members join VC</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/886743/pexels-photo-886743.jpeg" alt="Crypto charts">
+          <h3>Projects — Platforms</h3>
+          <ul>
+            <li>⏩ Vote Dextools</li>
+            <li>⏩ Dexscreener support</li>
+            <li>⏩ Vote Major</li>
+            <li>⏩ Members for VC</li>
+            <li>⏩ Team Hype & Host</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg" alt="Social media growth">
+          <h3>✖️ — Social Media</h3>
+          <ul>
+            <li>⏩ Views + comments + retweets</li>
+            <li>⏩ Real members join Space</li>
+            <li>⏩ Members for channels</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Roadmap</h2>
+
+      <div class="roadmap-step">
+        <div class="badge">Phase 1</div>
+        <h3>Project Setup</h3>
+        <p>Understanding your goals, preparing the brand, and planning support.</p>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="badge">Phase 2</div>
+        <h3>Community Building</h3>
+        <p>Bringing real members, activating voice chats, and growing engagement.</p>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="badge">Phase 3</div>
+        <h3>Marketing & Hype</h3>
+        <p>Votes, hype campaigns, and platform support like Dextools & Dexscreener.</p>
+      </div>
+
+      <div class="roadmap-step">
+        <div class="badge">Phase 4</div>
+        <h3>Long-term Growth</h3>
+        <p>Ongoing support, reputation building, and sustainable community.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <div class="contact-box">
+        <p>I guarantee you speed of work, good prices and confidentiality.</p>
+        <p>Contact me at any time:</p>
+        <p><strong>Telegram:</strong> <a href="https://t.me/jonny_Aw" target="_blank">@jonny_Aw</a></p>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+  © All rights reserved — Global Digital Solutions
+</footer>
+
+<script>
+const langButtons = document.querySelectorAll('.lang-btn');
+const blocks = {
+  ar: document.getElementById('lang-ar'),
+  en: document.getElementById('lang-en')
+};
+[4/24/2026 3:58 PM] Jonny Aw call me if I don’t reply { +3 UTC }: langButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const lang = btn.getAttribute('data-lang');
+    langButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (lang === 'ar') {
+      document.documentElement.setAttribute('dir', 'rtl');
+      document.documentElement.setAttribute('lang', 'ar');
+      blocks.ar.classList.add('active');
+      blocks.en.classList.remove('active');
+    } else {
+      document.documentElement.setAttribute('dir', 'ltr');
+      document.documentElement.setAttribute('lang', 'en');
+      blocks.en.classList.add('active');
+      blocks.ar.classList.remove('active');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
